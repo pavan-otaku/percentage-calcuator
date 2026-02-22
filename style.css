@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic:wght@100..400&family=Poppins:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tangerine:wght@400;700&display=swap');
+
+*{
+    margin: 5px;
+    padding:0;
+    box-shadow: none;
+}
+body{
+    min-height: 100vh;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    background:linear-gradient(135deg,#4E56C0,#9B5DE0,#D78FEE,#FDCFFA);
+}
+.container{
+    margin:2px;
+    font-size: medium;
+    font-family:'Poppins';
+    background:#FDCFFA;
+    height:auto;
+    display:grid;
+    gap:1px;
+    grid-column: 1, repeat;
+    width:400px;
+    border: none;
+    border-radius: 13px;
+
+
+}
+.container h1{
+    font-size: 30px;
+    color:#301ca0;
+    position:relative;
+    margin: 5px;
+    border-bottom:10px;
+    font-family:"Poppins";
+    cursor:pointer;
+}
+.container h1::after{
+    content:"";
+    position: absolute;
+    bottom:-6px;
+    width:0%;
+    left:0;
+    height: 3px;
+    background-color:#a15c48;
+    transition: 0.2s;
+
+}
+.container h1:hover::after{
+    width:100%;
+}
+
+.container  #rdl{
+    font-family: 'Poppins';
+    font-size: 19px;
+    color:#301ca0;
+
+}
+.container button{
+    width:35%;
+    font-family: 'Poppins';
+    color: #FDCFFA;
+    margin-right: 4px;
+    padding: 0.7em 1.7em;
+    font-size: 15px;
+    border-radius: 0.5em;
+    background: #4E56C0;
+    cursor: pointer;
+    border: 1px solid #301ca0;
+    transition: all 0.3s;
+    box-shadow: 6px 6px 12px #4E56C0, -6px -6px 12px #301ca0;
+
+}
+.container button:hover{
+    cursor:pointer;
+  border: 1px solid #4E56C0;
+}
+.container button:active{
+    transform: scale(1.2);
+     box-shadow: 4px 4px 12px #4E56C0, -4px -4px 12px #301ca0;
+}
+ /*inputs*/
+ .container  #input-field1,#input-field2{
+  width: 90%;
+  height: 40px;
+  border: none;
+  outline: none;
+  caret-color: rgb(255, 81, 0);
+  background-color: rgb(255, 255, 255);
+  border-radius: 30px;
+  padding-left: 15px;
+  letter-spacing: 0.8px;
+  color: rgb(19, 19, 19);
+  font-size: 13.4px;
+
+ }
+.container h6{
+    font-family: 'Poppins';
+    font-size:20px;
+    color:#301ca0;
+}
+
+ .container #result{
+    font-family: 'Poppins';
+    font-size: 19px;
+    padding:3px;
+    margin:4px;
+
+ } 
+.container #label1,#label2{
+    font-size: 20px;
+    font-family: 'Poppins';
+    color:#9B5DE0
+}
+
+
